@@ -206,42 +206,10 @@
   <div class="max-w-2xl mx-auto text-center">
     <h2 class="font-serif text-3xl sm:text-4xl text-brand-900 font-medium">Start the Conversation</h2>
     <p class="mt-4 text-slate-600">
-      Reach out to discuss individual coaching or custom team workshops.
+      Reach out to @hello@buildingresilience.center discuss individual coaching or custom team workshops.
     </p>
   </div>
 
-  <div class="mt-12 max-w-xl mx-auto bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
-    <!--
-      Switched from mailto: submission to Netlify Forms.
-      Requires: site is deployed on Netlify (it already is, per the Identity widget).
-      Netlify detects this form at build time because of data-netlify="true" + the
-      hidden "form-name" input. No backend code needed. Submissions show up under
-      Site settings > Forms in the Netlify dashboard, and you can wire up email
-      notifications there too.
-    -->
-    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="space-y-6">
-      <input type="hidden" name="form-name" value="contact" />
-      <p class="hidden">
-        <label>Don't fill this out if you're human: <input name="bot-field" /></label>
-      </p>
-      <div>
-        <label class="block text-sm font-medium text-brand-800">Name</label>
-        <input type="text" name="name" required class="mt-2 w-full rounded-md border border-slate-300 px-4 py-2.5 text-brand-900 focus:border-brand-800 focus:ring-1 focus:ring-brand-800 outline-none" />
-      </div>
-      <div>
-        <label class="block text-sm font-medium text-brand-800">Email Address</label>
-        <input type="email" name="email" required class="mt-2 w-full rounded-md border border-slate-300 px-4 py-2.5 text-brand-900 focus:border-brand-800 focus:ring-1 focus:ring-brand-800 outline-none" />
-      </div>
-      <div>
-        <label class="block text-sm font-medium text-brand-800">How can I help?</label>
-        <textarea name="message" rows="4" required class="mt-2 w-full rounded-md border border-slate-300 px-4 py-2.5 text-brand-900 focus:border-brand-800 focus:ring-1 focus:ring-brand-800 outline-none"></textarea>
-      </div>
-      <button type="submit" class="w-full py-3.5 px-6 rounded-md bg-accent-500 text-white font-semibold hover:bg-accent-600 transition-colors shadow-sm">
-        Send Message
-      </button>
-    </form>
-  </div>
-</section>
 
 <!-- Footer -->
 <footer class="border-t border-slate-800 bg-brand-900 text-slate-400 py-12">
